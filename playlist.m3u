@@ -1,19 +1,19 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="one" tvg-name="Alkass 1" tvg-logo="https://www.alkass.net/images/new-1.png" group-title="Alkass",Alkass 1
-https://liveeu-gcps.alkassdigital.net/alkass1-p/main.m3u8?hdnts=exp=1796656737~hmac=15c07506de9be1a3266578e8b37eef35e9c4b385353a9fd6b71a53a16e0ad2f0
+https://liveeu-gcps.alkassdigital.net/alkass1-p/main.m3u8?hdnts=exp=1796704393~hmac=1914471323b88ad7ece888b9f9e0d8712eb790fca34e054ce4cacb58df085fb6
 #EXTINF:-1 tvg-id="two" tvg-name="Alkass 2" tvg-logo="https://www.alkass.net/images/new-2.png" group-title="Alkass",Alkass 2
-https://liveeu-gcps.alkassdigital.net/alkass2-p/main.m3u8?hdnts=exp=1796656737~hmac=1ef1fdc0d69491fe5f92c512182130f3b19f14fc32c08590b49c48f2820dc14c
+https://liveeu-gcps.alkassdigital.net/alkass2-p/main.m3u8?hdnts=exp=1796704393~hmac=2f61bfdffae5ee94311b5bb2db29ec88a2bea9cbf4ca176946a929d3b98681f7
 #EXTINF:-1 tvg-id="three" tvg-name="Alkass 3" tvg-logo="https://www.alkass.net/images/new-3.png" group-title="Alkass",Alkass 3
-https://liveeu-gcps.alkassdigital.net/alkass3-p/main.m3u8?hdnts=exp=1796656737~hmac=f6cec654c678394506c02d4d4fcae1b11956fb83b96756c670057642de19658b
+https://liveeu-gcps.alkassdigital.net/alkass3-p/main.m3u8?hdnts=exp=1796704393~hmac=7e562a3134487bd78bd04ab17dd2397a0ea0fe415281dfc22116e525c192bc1b
 #EXTINF:-1 tvg-id="four" tvg-name="Alkass 4" tvg-logo="https://www.alkass.net/images/new-4.png" group-title="Alkass",Alkass 4
-https://liveeu-gcps.alkassdigital.net/alkass4-p/main.m3u8?hdnts=exp=1796656737~hmac=b54c2161c137ad704b0360490250b7491a578bb94df521701782f428a254891b
+https://liveeu-gcps.alkassdigital.net/alkass4-p/main.m3u8?hdnts=exp=1796704393~hmac=2e1a7f59d98a8eb6116fd1d4276fb102bef21965549d4b2cb20e469e812202f3
 #EXTINF:-1 tvg-id="nine" tvg-name="nine" tvg-logo="https://www.alkass.net/images/new-9.png" group-title="Alkass",nine
-https://liveakgrns.alkassdigital.net/hls/live/20003219/alkass9/master.m3u8?hdnts=exp=1796656737~hmac=7094b31aed94fd6adabab9bcdeb79afb391a03430bae14a10d50161262b29e3c
+https://liveakgrns.alkassdigital.net/hls/live/20003219/alkass9/master.m3u8?hdnts=exp=1796704393~hmac=4166562f67a117c7a4bcf72e2aae69265542e61579b8ce4e3dd6f4b96213aa81
 #EXTINF:-1 tvg-id="ten" tvg-name="ten" tvg-logo="https://www.alkass.net/images/new-10.png" group-title="Alkass",ten
-https://liveakgrns.alkassdigital.net/hls/live/20003219/alkass10/master.m3u8?hdnts=exp=1796656737~hmac=7321bf28f810e241f12c8488ea0e5913e33ba233c49a8fe8da8124e76d0fd455
+https://liveakgrns.alkassdigital.net/hls/live/20003219/alkass10/master.m3u8?hdnts=exp=1796704393~hmac=ed5183fc44f600d4b862d221eb447bd547fdf6f87f1c4dc8ca2e8471b7de2f4d
 #EXTINF:-1 tvg-id="shoof1" tvg-name="shoof1" tvg-logo="https://www.alkass.net/images/shoof1.png" group-title="Alkass",shoof1
-https://liveakgrns.alkassdigital.net/hls/live/20003219/shooflivevssaua/master.m3u8?hdnts=exp=1796656737~hmac=dfb0be8ffa6f4465603b6c531fcc6cf6b910ee22c6a2cb01d48b5c90bc407741
+https://liveakgrns.alkassdigital.net/hls/live/20003219/shooflivevssaua/master.m3u8?hdnts=exp=1796704393~hmac=489a152ba024fe1e6cc2e31e5cc85f3c36f5d4a7fbba3b50c914610f3f9de569
 #EXTINF:-1 tvg-id="shoof2" tvg-name="shoof2" tvg-logo="https://www.alkass.net/images/shoof2.png" group-title="Alkass",shoof2
-https://liveakgrns.alkassdigital.net/hls/live/20003219/shoof2/master.m3u8?hdnts=exp=1796656737~hmac=68dc0677cb2031d280da3062f333a5a51d9b53f014cf35bb2f082b50857705dc
+https://liveakgrns.alkassdigital.net/hls/live/20003219/shoof2/master.m3u8?hdnts=exp=1796704393~hmac=824af61f45f752bbf57b407d9839224b6808bbd20927bd5e1bbc2610b3ca3c2d
 #EXTINF:-1 tvg-id="shoof3" tvg-name="shoof3" tvg-logo="https://www.alkass.net/images/shoof3.png" group-title="Alkass",shoof3
-https://liveakgrns.alkassdigital.net/hls/live/20003219/shoof3/master.m3u8?hdnts=exp=1796656737~hmac=aa95ed4ee921f017bbb1cc4dd9b2be6467ca880bd0b09c2220b385fdedd6d949
+https://liveakgrns.alkassdigital.net/hls/live/20003219/shoof3/master.m3u8?hdnts=exp=1796704393~hmac=052d3abfb02b42dc8d9a9e7afcd9482b04dc89bc197136b74a5f318666a95fea
