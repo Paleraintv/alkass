@@ -1,11 +1,11 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="one" tvg-name="Alkass 1" tvg-logo="https://www.alkass.net/images/new-1.png" group-title="Alkass",Alkass 1
-https://liveeu-gcps.alkassdigital.net/alkass1-p/main.m3u8?hdnts=exp=1798492746~hmac=e2f23b8d573f3d892aa7e65edcdddbe6470c3fbef578e936c3b8d48d47e810d3
+https://liveeu-gcps.alkassdigital.net/alkass1-p/main.m3u8?hdnts=exp=1798516438~hmac=0610c08acf7e9427521792c2c191430c5438cdde9d81ab9b06020527a969753c
 #EXTINF:-1 tvg-id="two" tvg-name="Alkass 2" tvg-logo="https://www.alkass.net/images/new-2.png" group-title="Alkass",Alkass 2
-https://liveeu-gcps.alkassdigital.net/alkass2-p/main.m3u8?hdnts=exp=1798492746~hmac=cb75c43f73554dffac035dc08b946ae2a47f31d361674026fa718a271e152a37
+https://liveeu-gcps.alkassdigital.net/alkass2-p/main.m3u8?hdnts=exp=1798516438~hmac=2a02f1f230a34607fd8657649dd2e27936f5d11b5e709e741e253dccbb1d7ae9
 #EXTINF:-1 tvg-id="three" tvg-name="Alkass 3" tvg-logo="https://www.alkass.net/images/new-3.png" group-title="Alkass",Alkass 3
-https://liveeu-gcps.alkassdigital.net/alkass3-p/main.m3u8?hdnts=exp=1798492746~hmac=a1d64c1b2ac1b567746045e89b5a0001d2f7a8b9aa0bfac1416797fc75af9fb4
+https://liveeu-gcps.alkassdigital.net/alkass3-p/main.m3u8?hdnts=exp=1798516438~hmac=c84644a569b621edb197101a104898729a84f12aca73a34fe1bb7414186a3f36
 #EXTINF:-1 tvg-id="four" tvg-name="Alkass 4" tvg-logo="https://www.alkass.net/images/new-4.png" group-title="Alkass",Alkass 4
-https://liveeu-gcps.alkassdigital.net/alkass4-p/main.m3u8?hdnts=exp=1798492746~hmac=86305b9352654b1758327aa0fbb20d024de97090196f58f6ae674082cdc06e2f
+https://liveeu-gcps.alkassdigital.net/alkass4-p/main.m3u8?hdnts=exp=1798516438~hmac=43f21c379af5821f217097ac02876c512def074749bbe05ecae1380f6336bf2f
 #EXTINF:-1 tvg-id="shoof1" tvg-name="shoof1" tvg-logo="https://www.alkass.net/images/shoof1.png" group-title="Alkass",shoof1
-https://liveakgrns.alkassdigital.net/hls/live/20003219/shooflivevssaua/master.m3u8?hdnts=exp=1798492746~hmac=a5e1ed702799cd9391f65f0cca95fdc2a29e750b3e3287918463248d239a3dcc
+https://liveakgrns.alkassdigital.net/hls/live/20003219/shooflivevssaua/master.m3u8?hdnts=exp=1798516438~hmac=28c8aa24a209ccc2e9ccc1fdb37e09b15b3a9a48a001c8e1f47d8959b4eb3cc7
